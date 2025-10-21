@@ -1,0 +1,50 @@
+.logo{
+    height: 100px;
+    width: auto;
+}
+
+.inicio{
+    height: 100vh;
+    background-image: url(../images/encabezado.png);
+    background-size: cover;
+
+}
+.inicio-titulo{
+    color: white;
+    margin-top: 20%;
+}
+.somos{
+    height: 100vh;
+    background-image: url(../images/fondo.png);
+    background-size: cover;
+}
+.titulo-superpuesto{
+    position: relative;
+    display: inline-block;
+    font-family: "Nosifer", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.fondo{
+    font-size: 80px;
+    color: #c91ab0;
+    font-weight: bold;
+}
+.encima{
+    position: absolute;
+    top: 3%;
+    left: 31%;
+    transform: translate(-30%, 90%);
+    font-size: 24px;
+    font-weight: bold;
+    color: #562365;
+    white-space: nowrap;
+}
+.mt-6{
+    margin-top: 6rem;
+}
+.servicios{
+    height: 100vh;
+    background-image: url(../images/fondo1.png);
+    background-size: cover;
+}
